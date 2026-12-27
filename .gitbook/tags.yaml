@@ -1,0 +1,36 @@
+- tag: big-release
+  label: Big release
+  icon: list
+  color: $success
+- tag: giga-release
+  label: Giga release
+  icon: rocket
+  color: $success
+- tag: improvements
+  label: Improvements
+  icon: sparkles
+  color: $primary
+- tag: fixes
+  label: Fixes
+  icon: wrench
+  color: $danger
+- tag: updates
+  label: Updates
+  icon: rotate
+  color: $info
+- tag: month-release
+  label: Month release
+  icon: calendar-check
+  color: $success
+- tag: new-things
+  label: New things/features
+  icon: circle-star
+  color: $warning
+- tag: feature-rollout
+  label: Feature rollout
+  icon: tape
+  color: $danger
+- tag: breaking
+  label: Breaking
+  icon: rotate-reverse
+  color: $danger
