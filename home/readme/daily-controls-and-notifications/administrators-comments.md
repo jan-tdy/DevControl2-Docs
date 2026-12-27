@@ -4,9 +4,8 @@ icon: sparkles
 
 # Administrator's comments
 
-Bombol.Space administrator sometimes writes some information about tonight's weather.
+The Bombol.Space administrator sometimes writes a short note about tonight, for example when clouds are expected or the weather forecast is unreliable.
 
-In such cases, it will appear here:
+The note appears on the Overview tab of [CtrlPanel](ctrlpanel.md) and [Vega](vega/) in a yellow card called **Administrator's comments**. When there is no note, the card is not shown.
 
-<figure><img src="../../.gitbook/assets/administartors-comments.png" alt=""><figcaption><p>Screenshot showing where administrator's comments are</p></figcaption></figure>
-
+In Vega you can hide it in [Preferences](vega/preferences.md).

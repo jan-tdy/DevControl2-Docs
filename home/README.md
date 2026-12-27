@@ -38,10 +38,12 @@ It covers daily tasks, basic dashboard setup, and troubleshooting.
 
 ### 🏗️ System overview and current status
 
-To use DevControl2 correctly, keep the current hardware status in mind:
+To use DevControl2 correctly, keep the current status in mind:
 
-* **Roof management:** Currently runs in **Simulator (Demo) Mode**. Roof move requests can be sent through the interface, but physical hardware does not exist yet.
-* **Cameras and sensors:** Active and ready for real-time monitoring.
+* **Dashboards:** [CtrlPanel](readme/daily-controls-and-notifications/ctrlpanel.md) is the main dashboard. [Vega](readme/daily-controls-and-notifications/vega/) is the beta and [Nova](readme/daily-controls-and-notifications/nova.md) is an experiment.
+* **Sensors and power:** Active. You can monitor the alarm state, the EcoFlow power stations and your own smart plug in real time.
+* **Smart plugs:** You can switch your own plug.
+* **Roof management:** The roof requests run in **demo mode**. Requests can be sent through the interface, but no real roof hardware carries them out yet.
 
 ### 🚀 Quick start guide
 
@@ -53,24 +55,21 @@ Configure your profile first:
 * **Navigation:** [Customize sidebar](readme/set-up-your-account/customize-sidebar.md) to keep your most-used dashboards easy to reach.
 * **Profile:** Review your [login credentials](readme/set-up-your-account/reset-password.md) and add a [profile picture](readme/set-up-your-account/add-a-profile-picture.md) if you want one.
 
-#### 2. Access the dashboard
+#### 2. Open a dashboard
 
-The dashboard is... everything you need:
-
-* Open the [main dashboard](readme/daily-controls-and-notifications/main-dashboard.md) and confirm that graphs, status cards, and [camera streams](readme/daily-controls-and-notifications/use-the-camera-card.md) load correctly.
+* Open [CtrlPanel](readme/daily-controls-and-notifications/ctrlpanel.md) and confirm that the status cards load.
+* To see whether tonight is worth observing, open [Vega](readme/daily-controls-and-notifications/vega/go-wait-no-go.md).
 * If data looks frozen or outdated, use [Refreshing page](readme/troubleshooting/refreshing-page.md).
 
 {% hint style="info" %}
-We recommend reading the following page first: [Main dashboard](readme/daily-controls-and-notifications/main-dashboard.md)
+We recommend reading the following page first: [Dashboards](readme/daily-controls-and-notifications/main-dashboard.md)
 {% endhint %}
 
-#### 3. Standard operating procedures
+#### 3. Daily use
 
-Daily operation usually includes these actions:
-
-* **Incident management:** If [an alert is active](readme/daily-controls-and-notifications/understand-alerts.md), follow the instructions shown on the alert card.
-* **Hardware control:** Use toggle switches for socket control. Physical socket control is not deployed yet.
-* **Roof operations:** Send roof requests from the controls area. Roof control currently runs in demo mode.
+* **Alerts:** If [an alert is active](readme/daily-controls-and-notifications/understand-alerts.md), follow the instructions shown on the alert card.
+* **Your telescope power:** Use the toggle on your smart plug card. Vega asks for confirmation first.
+* **Notifications:** Choose what you receive on your phone in [Vega Preferences](readme/daily-controls-and-notifications/vega/preferences.md).
 
 ### 🛠️ Troubleshooting basic issues
 

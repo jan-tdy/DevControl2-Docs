@@ -20,8 +20,16 @@ layout:
     visible: true
 ---
 
-# Beta/alpha features
+# Beta and experimental features
 
-Do not hesitate to contact us for access at devcontrol2@bombol.space
+Some parts of DevControl2 are not finished. We label them so you know what to expect.
 
-Includes things like the 2D-view floorplan of some other buildings, the last cat photo and maybe even more (as for April 30 year 2026)
+| Label | Meaning | Where |
+|---|---|---|
+| **Main** | Stable and in daily use | [CtrlPanel](../daily-controls-and-notifications/ctrlpanel.md) |
+| **Beta** | Works, but may change between updates | [Vega](../daily-controls-and-notifications/vega/) |
+| **Experiment** | May change or break without notice | [Nova](../daily-controls-and-notifications/nova.md) |
+
+Client accounts do not have a switch for beta features. Vega and Nova are open to you as they are.
+
+We would like to hear about problems and ideas for Vega and Nova: [devcontrol2@bombol.space](mailto:devcontrol2@bombol.space)

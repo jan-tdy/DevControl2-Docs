@@ -63,7 +63,7 @@ Confirm that the sidebar now matches the way you work.
 
 For most users, this order works well:
 
-1. CtrlPanel
+1. CtrlPanel (or Vega, if you prefer the beta)
 2. Activity
 
 ### Restore a hidden sidebar item

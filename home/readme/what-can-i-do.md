@@ -7,23 +7,26 @@ icon: compass
 
 ## What can I do?
 
-DevControl2 brings almost all Bombol.space facility devices into one Home Assistant interface.
+DevControl2 brings the Bombol.Space facility devices into one Home Assistant interface.
 
-### Monitor the facility
+### Check the facility
 
-Use the [main dashboard](daily-controls-and-notifications/main-dashboard.md) to check:
+Use the [dashboards](daily-controls-and-notifications/main-dashboard.md) to check:
 
-* observing conditions, moon data, and forecasts
-* EcoFlow battery level, solar input, and power use
-* Tapo door and motion states, plus camera feeds
+* the alarm state, observing conditions, the Moon and the forecast
+* EcoFlow battery level, input power and output power
 
-### Respond to updates
+### Decide if tonight is worth it
 
-Review [in-dashboard notifications](daily-controls-and-notifications/in-dashboard-notifications/) for recent events. Enable [phone notifications](daily-controls-and-notifications/mobile-app/phone-notifications.md) through the administrator.
+[Vega](daily-controls-and-notifications/vega/) shows a [GO / WAIT / NO-GO verdict](daily-controls-and-notifications/vega/go-wait-no-go.md) with the reason, a countdown to the imaging window and the night quality.
 
-### Use AI features
+### Control your own telescope power
 
-Open [AI features](daily-controls-and-notifications/ai-features/) for an AI summary or Home Assistant Assist. Use them to understand available status data quickly.
+Switch your smart plug and see its consumption in CtrlPanel, or on the [My Telescope](daily-controls-and-notifications/vega/my-telescope.md) tab in Vega.
+
+### Get notified
+
+Review [in-dashboard notifications](daily-controls-and-notifications/in-dashboard-notifications/) for recent events. Choose your phone notifications in [Vega Preferences](daily-controls-and-notifications/vega/preferences.md) after the administrator [enables them](daily-controls-and-notifications/mobile-app/phone-notifications.md).
 
 ### Personalize your workspace
 
