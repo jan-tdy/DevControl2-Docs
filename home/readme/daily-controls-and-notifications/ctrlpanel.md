@@ -4,7 +4,7 @@ icon: console
 
 # CtrlPanel
 
-CtrlPanel is the main DevControl2 dashboard. It has three tabs for everyone: **Overview**, **Security** and **Info**. A fourth tab, **Testing (Alpha)**, is for administrators only.
+CtrlPanel is the main DevControl2 dashboard. Its main tab is **Overview**. The **Info** tab has the release name and links.
 
 ## Overview
 
@@ -30,18 +30,6 @@ The Overview tab is one page. From top to bottom:
 Cards that show nothing are normal. Alerts and notifications are only shown when there is something to report.
 {% endhint %}
 
-## Security
-
-The Security tab has the camera views of the Visual pavilion (the Annke camera and the Tapo camera), the controls for the cameras and a link to the public [Allsky camera page](https://bombol.space/allsky-piconcillo/).
-
-The alarm panel and the camera controls (pan and tilt, infrared lamp, siren) are available to administrators only. Everyone else sees the camera pictures.
-
-The Annke view is a picture that refreshes every two seconds, not a continuous video stream. Use the snapshot button on a camera card to save the current picture.
-
 ## Info
 
 The Info tab shows the release name, a link to this documentation and a link to the news in the Google chat group. If your account has subscription details, they are shown here too.
-
-## Testing (Alpha)
-
-Administrators only. It holds the controls and simulators used to test new features, so it is not documented here.

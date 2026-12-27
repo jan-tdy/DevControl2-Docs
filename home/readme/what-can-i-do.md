@@ -15,7 +15,6 @@ Use the [dashboards](daily-controls-and-notifications/main-dashboard.md) to chec
 
 * the alarm state, observing conditions, the Moon and the forecast
 * EcoFlow battery level, input power and output power
-* the camera views and the Allsky camera
 
 ### Decide if tonight is worth it
 

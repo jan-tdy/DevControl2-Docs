@@ -29,22 +29,21 @@ Your account decides what you can see and do. There are two kinds of accounts.
 A client account is for a telescope hosting customer. You can:
 
 * open [CtrlPanel](../daily-controls-and-notifications/ctrlpanel.md), [Vega](../daily-controls-and-notifications/vega/) and [Nova](../daily-controls-and-notifications/nova.md)
-* see the shared status: alarm state, conditions, the GO / WAIT / NO-GO verdict, EcoFlow power and the camera views
+* see the shared status: alarm state, conditions, the GO / WAIT / NO-GO verdict, EcoFlow power
 * see and switch **your own** smart plug, and see its consumption
 * use your Vega [Preferences](../daily-controls-and-notifications/vega/preferences.md)
 
 You cannot see the plugs of other clients.
 
-You cannot use the alarm, the camera controls (pan, tilt, infrared lamp, siren), the Testing tabs or the Admin dashboard. They are not shown to you.
+You cannot use the alarm or the administrator tools. They are not shown to you.
 
 ## Administrator
 
 Administrators run the facility. DevControl2 has an administrator and Bombol.Space has an administrator, see [Contact us](contact-us.md). They can use everything a client can, plus:
 
 * the alarm panel
-* the camera controls
 * the smart plugs of all clients
-* the Testing tabs and the Admin dashboard
+* the Admin dashboard and other administrator tools
 * the Home Assistant settings
 
 {% hint style="warning" %}

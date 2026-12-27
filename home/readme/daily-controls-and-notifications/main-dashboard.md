@@ -28,7 +28,7 @@ DevControl2 has three dashboards. They show the same facility, but they are at d
 
 | Dashboard | Status | Use it for |
 |---|---|---|
-| [CtrlPanel](ctrlpanel.md) | Main dashboard | Daily status: alarm, conditions, EcoFlow power, your smart plug, cameras |
+| [CtrlPanel](ctrlpanel.md) | Main dashboard | Daily status: alarm, conditions, EcoFlow power, your smart plug |
 | [Vega](vega/) | Beta | Everything in CtrlPanel, plus the GO / WAIT / NO-GO verdict for tonight, My Telescope and Preferences |
 | [Nova](nova.md) | Experiment | A new design of the same data. It may change or break |
 
@@ -48,7 +48,7 @@ Try **Nova** if you want to see where the project is going and give feedback. It
 
 ## What you can see depends on your account
 
-Clients see their own smart plug, the camera views and the shared status. Alarm and camera controls, the Testing tabs and the Admin dashboard are for administrators. See [User roles](../other-informations/user-roles.md).
+Clients see their own smart plug and the shared status. The alarm and the administrator tools are for administrators. See [User roles](../other-informations/user-roles.md).
 
 ## Feedback
 

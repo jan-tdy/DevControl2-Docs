@@ -41,7 +41,7 @@ It covers daily tasks, basic dashboard setup, and troubleshooting.
 To use DevControl2 correctly, keep the current status in mind:
 
 * **Dashboards:** [CtrlPanel](readme/daily-controls-and-notifications/ctrlpanel.md) is the main dashboard. [Vega](readme/daily-controls-and-notifications/vega/) is the beta and [Nova](readme/daily-controls-and-notifications/nova.md) is an experiment.
-* **Cameras, sensors and power:** Active. You can monitor the cameras, the alarm state, the EcoFlow power stations and your own smart plug in real time.
+* **Sensors and power:** Active. You can monitor the alarm state, the EcoFlow power stations and your own smart plug in real time.
 * **Smart plugs:** You can switch your own plug.
 * **Roof management:** The roof requests run in **demo mode**. Requests can be sent through the interface, but no real roof hardware carries them out yet.
 
@@ -57,7 +57,7 @@ Configure your profile first:
 
 #### 2. Open a dashboard
 
-* Open [CtrlPanel](readme/daily-controls-and-notifications/ctrlpanel.md) and confirm that the status cards and the [camera views](readme/daily-controls-and-notifications/ctrlpanel.md#security) load.
+* Open [CtrlPanel](readme/daily-controls-and-notifications/ctrlpanel.md) and confirm that the status cards load.
 * To see whether tonight is worth observing, open [Vega](readme/daily-controls-and-notifications/vega/go-wait-no-go.md).
 * If data looks frozen or outdated, use [Refreshing page](readme/troubleshooting/refreshing-page.md).
 

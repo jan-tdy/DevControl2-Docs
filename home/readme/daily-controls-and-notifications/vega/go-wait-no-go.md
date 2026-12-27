@@ -28,12 +28,13 @@ The card at the top of the Vega Overview tab answers one question: is it worth o
 
 The verdict looks at the forecast and at the power stations:
 
-| Input | WAIT | NO-GO |
-|---|---|---|
-| Cloud cover | above 25 % | above 50 % |
-| Rain | | any precipitation |
-| Lowest EcoFlow battery (River or Delta) | below 50 % | below 30 % |
-| Time | outside the imaging window | |
+| Input | NO-GO |
+|---|---|
+| Cloud cover | above 50 % |
+| Rain | any precipitation |
+| Lowest EcoFlow battery (River or Delta) | below 30 % |
+
+**WAIT** means conditions are borderline (moderate cloud cover, a battery that is getting lower) or the imaging window is not open. The **Debug** section of the card lists the exact values it uses right now.
 
 If no data arrives from the EcoFlow power stations for 15 minutes, the verdict switches to **WAIT** with the reason "data outdated", so you never plan a night on old numbers.
 
