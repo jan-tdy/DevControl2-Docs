@@ -24,6 +24,7 @@
     * [Mobile app](readme/daily-controls-and-notifications/mobile-app/README.md)
       * [Phone notifications](readme/daily-controls-and-notifications/mobile-app/phone-notifications.md)
     * [Administrator's comments](readme/daily-controls-and-notifications/administrators-comments.md)
+    * [2D View floorplan card](readme/daily-controls-and-notifications/2d-view-floorplan-card.md)
   * [Other informations](readme/other-informations/README.md)
     * [Beta and experimental features](readme/other-informations/beta-alpha-features.md)
     * [User roles](readme/other-informations/user-roles.md)

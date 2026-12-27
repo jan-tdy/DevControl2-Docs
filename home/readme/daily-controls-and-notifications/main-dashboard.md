@@ -29,7 +29,7 @@ DevControl2 has three dashboards. They show the same facility, but they are at d
 | Dashboard | Status | Use it for |
 |---|---|---|
 | [CtrlPanel](ctrlpanel.md) | Main dashboard | Daily status: alarm, conditions, EcoFlow power, your smart plug |
-| [Vega](vega/) | Beta | Everything in CtrlPanel, plus the GO / WAIT / NO-GO verdict for tonight, My Telescope and Preferences |
+| [Vega](vega/) | Beta | Newer features that are still changing a lot. See the [Vega page](vega/) |
 | [Nova](nova.md) | Experiment | A new design of the same data. It may change or break |
 
 Open them from the sidebar. All three are tabs of the same system, so the alarm, the EcoFlow batteries and your smart plug are the same everywhere.
@@ -42,9 +42,9 @@ All times on the dashboards are in **UTC**, unless a card says otherwise. Check 
 
 Use **CtrlPanel** if you only want to check the facility and switch your plug.
 
-Use **Vega** if you want to know whether tonight is worth observing, want notifications about it, or want a page for your own telescope.
+Use **Vega** if you want to try the newer features, such as the GO / WAIT / NO-GO verdict and notifications.
 
-Try **Nova** if you want to see where the project is going and give feedback. It is not meant to replace the other two yet.
+**Nova** is just a different, experimental version of the dashboard. It does not replace the other two.
 
 ## What you can see depends on your account
 
