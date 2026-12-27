@@ -5,47 +5,32 @@ icon: bell
 
 # In-dashboard notifications
 
-## In-dashboard notifications
+In-dashboard notifications are cards at the top of the **Overview** tab of [CtrlPanel](../ctrlpanel.md) and [Vega](../vega/). They appear only when something happened, so an empty top of the page means there is nothing to report.
 
-DevControl2 includes in-dashboard notifications to keep you informed about important updates.
+## Red notifications
 
-### Where notifications appear
+Something needs a look:
 
-They appear at the top of the **Conditions** tab.
+* **Alert (warning)**, **Alert (park)** or **Alert (alarm-state)** was triggered recently
+* motion was detected in the control room
+* the control room door was opened recently
+* a camera detected an event recently
 
-### Notification expiry
+## Yellow notifications
 
-Most event notifications expire 20 minutes after their triggering event.
+Something to be aware of:
 
-The notification disappears automatically after that period. A new event creates a new notification.
+* the EcoFlow battery is running low
+* a roof request failed. Check the park and rain status
+* [maintenance mode](maintenance-mode.md) is on
 
-Persistent status notifications can remain visible until their condition clears.
+Each card shows how long ago the event happened. Most event notifications disappear automatically 20 minutes after the event, and a new event creates a new notification. Status notifications such as maintenance mode stay until the condition clears.
 
-### Read a notification
+You cannot dismiss notifications from the dashboard.
 
-The following screenshot shows an example:
+## Phone notifications
 
-<figure><img src="../../../.gitbook/assets/in-dahnotfications.png" alt=""><figcaption></figcaption></figure>
-
-### Available notifications
-
-**Red notifications** report recent alerts, motion, door activity, or camera events.
-
-**Yellow notifications** report low EcoFlow battery, failed roof requests, or maintenance mode.
-
-### Manage notifications
-
-You cannot dismiss or configure notifications from the dashboard.
-
-### Notification settings
-
-Contact the administrator to request notification changes for your account.
-
-The administrator may disable selected notifications.
-
-### When a notification needs action
-
-Read the displayed instructions before taking action.
+The cards only show what is on the dashboard. To get a message on your phone, see [Phone notifications](../mobile-app/phone-notifications.md).
 
 {% hint style="info" %}
 For equipment-safety alerts, see [Understand alerts](../understand-alerts.md).

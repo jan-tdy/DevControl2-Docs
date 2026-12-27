@@ -72,7 +72,7 @@ Do this immediately:
 
 1. Change your password, if you still can log in.
 2. Log out on shared or borrowed devices.
-3. Contact support at [devcontrol@bombol.space](mailto:devcontrol@bombol.space).
+3. Contact support at [devcontrol2@bombol.space](mailto:devcontrol2@bombol.space).
 4. Mention that you suspect unauthorized access.
 
 ### Good password rules

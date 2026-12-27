@@ -22,179 +22,35 @@ layout:
 
 # User roles
 
-Some things over there may change very quickly; see "last updated" at the bottom of this page. Thanks.
+Your account decides what you can see and do. There are two kinds of accounts.
 
-Your **role** decides what tabs you can see and what you see inside those visible tabs....
+## Client
 
-### Main-dashboard tabs:
+A client account is for a telescope hosting customer. You can:
 
-#### Conditions tab
+* open [CtrlPanel](../daily-controls-and-notifications/ctrlpanel.md), [Vega](../daily-controls-and-notifications/vega/) and [Nova](../daily-controls-and-notifications/nova.md)
+* see the shared status: alarm state, conditions, the GO / WAIT / NO-GO verdict, EcoFlow power and the camera views
+* see and switch **your own** smart plug, and see its consumption
+* use your Vega [Preferences](../daily-controls-and-notifications/vega/preferences.md)
 
-{% tabs fullWidth="false" %}
-{% tab title="Regular user" %}
-No restrictions for viewing and using, but beta/alpha features are disabled for normal users by default.
-{% endtab %}
+You cannot see the plugs of other clients.
 
-{% tab title="Regular user with beta/alpha features enabled" %}
-No restrictions for viewing and using.
-{% endtab %}
+You cannot use the alarm, the camera controls (pan, tilt, infrared lamp, siren), the Testing tabs or the Admin dashboard. They are not shown to you.
 
-{% tab title="Bombol.space staff" %}
-No restrictions for viewing and using.
-{% endtab %}
+## Administrator
 
-{% tab title="Devcontrol2 administrator" %}
-No restrictions for viewing and using.
+Administrators run the facility. DevControl2 has an administrator and Bombol.Space has an administrator, see [Contact us](contact-us.md). They can use everything a client can, plus:
 
-No restrictions for editing.
-{% endtab %}
-{% endtabs %}
-
-#### Cameras tab
-
-{% tabs fullWidth="false" %}
-{% tab title="Regular user" %}
-No restrictions for viewing and using, but beta/alpha features are disabled for normal users by default.
-{% endtab %}
-
-{% tab title="Regular user with beta/alpha features enabled" %}
-No restrictions for viewing and using.
-{% endtab %}
-
-{% tab title="Bombol.space staff" %}
-No restrictions for viewing and using.
-{% endtab %}
-
-{% tab title="Devcontrol2 administrator" %}
-No restrictions for viewing and using.
-
-No restrictions for editing.
-{% endtab %}
-{% endtabs %}
-
-#### Controls tab
-
-{% tabs fullWidth="false" %}
-{% tab title="Regular user" %}
-(No restrictions for viewing and using features available for this user role.)
-
-Beta/alpha features are disabled for normal users by default.
-
-Can use controls for their smart sockets, park telescope, etc.
-
-Can request a roof open/close, etc.
-
-Can use limited 2D-view floorplan card
+* the alarm panel
+* the camera controls
+* the smart plugs of all clients
+* the Testing tabs and the Admin dashboard
+* the Home Assistant settings
 
 {% hint style="warning" %}
-Requesting a roof move is a demo feature (we don't have any real pavillon installed yet...)
+Requesting a roof move is a demo feature. There is no real roof hardware controlled by DevControl2 yet.
 {% endhint %}
 
-{% hint style="warning" %}
-Controlling sockets is planned but not supported yet.
-{% endhint %}
-{% endtab %}
+## Need more access?
 
-{% tab title="Regular user with beta/alpha features enabled" %}
-(No restrictions for viewing and using features available for this user role.)
-
-Can use beta features for this user role (such as (in future) also limited 2D-view floorplan card with their controls like smart sockets.
-
-Can use controls for their smart sockets, park telescope, etc.
-
-Can request a roof open/close, etc.
-
-{% hint style="warning" %}
-Requesting a roof move is a demo feature (we don't have any real pavillon installed yet...)
-{% endhint %}
-
-{% hint style="warning" %}
-Controlling sockets is planned but not supported yet.
-{% endhint %}
-{% endtab %}
-
-{% tab title="Bombol.space staff" %}
-No restrictions for viewing and using.
-{% endtab %}
-
-{% tab title="Devcontrol2 administrator" %}
-No restrictions for viewing and using.
-
-No restrictions for editing.
-{% endtab %}
-{% endtabs %}
-
-#### Info tab
-
-{% tabs fullWidth="false" %}
-{% tab title="Regular user" %}
-No restrictions for viewing and using, but beta/alpha features are disabled for normal users by default.
-{% endtab %}
-
-{% tab title="Regular user with beta/alpha features enabled" %}
-No restrictions for viewing and using.
-{% endtab %}
-
-{% tab title="Bombol.space staff" %}
-No restrictions for viewing and using.
-{% endtab %}
-
-{% tab title="Devcontrol2 administrator" %}
-No restrictions for viewing and using.
-
-No restrictions for editing.
-{% endtab %}
-{% endtabs %}
-
-#### Testing tab
-
-{% tabs fullWidth="false" %}
-{% tab title="Regular user" %}
-Not visible
-{% endtab %}
-
-{% tab title="Regular user with beta/alpha features enabled" %}
-No restrictions for viewing and using features available for this user role. More information can be provided via our email.
-{% endtab %}
-
-{% tab title="Bombol.space staff" %}
-No restrictions for viewing and using.
-{% endtab %}
-
-{% tab title="Devcontrol2 administrator" %}
-No restrictions for viewing and using.
-
-No restrictions for editing.
-{% endtab %}
-{% endtabs %}
-
-#### Garden tab (coming soon)
-
-{% tabs fullWidth="false" %}
-{% tab title="Regular user" %}
-Not visible
-{% endtab %}
-
-{% tab title="Regular user with beta/alpha features enabled" %}
-No restrictions for viewing and using features available for this user role. More information can be provided via our email.
-{% endtab %}
-
-{% tab title="Bombol.space staff" %}
-No restrictions for viewing and using.
-{% endtab %}
-
-{% tab title="Devcontrol2 administrator" %}
-No restrictions for viewing and using.
-
-No restrictions for editing.
-{% endtab %}
-{% endtabs %}
-
-
-
-
-
-
-
-
-
+Write to [devcontrol2@bombol.space](mailto:devcontrol2@bombol.space) and tell us what you need and why.
