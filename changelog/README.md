@@ -60,6 +60,16 @@ We’ve upgraded our changelog again! From now on, we will just write an underst
 {% endhint %}
 
 {% updates format="full" %}
+{% update date="2026-12-30" tags="new-things,improvements,fixes" %}
+## December 30, 2026
+
+**Vega** Overview got a new **AstroWeather sidebar** on the right. It shows the current conditions, the forecast, and a graph of tonight at a glance. It appears on windows at least 1280 px wide; on narrower screens, the same information stays in the **Astro Weather** section.
+
+The **Sun** cards used to show civil twilight. They now show the real **sunset** and **sunrise**.
+
+All times now use the **24-hour** format with the time zone. The Sun and Moon cards show **local time** and **UTC** together, also in **My Telescope**.
+{% endupdate %}
+
 {% update date="2026-12-26" tags="new-things,feature-rollout,improvements,big-release,fixes" %}
 ## December 26, 2026
 
